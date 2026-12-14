@@ -1,0 +1,12 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-gallery section-pad" aria-label="Salt & Sand properties">
+	<div class="site-container home-gallery__grid">
+		<OptimizedImage src={media.home.gallery[0]} alt="A bright interior in a coastal residence." class="cover-image" sizes="(min-width: 1200px) 31vw, 100vw" reveal="scale-down" revealDelay={0} />
+		<OptimizedImage src={media.home.gallery[1]} alt="A landscaped garden and outdoor living area." class="cover-image" sizes="(min-width: 1200px) 31vw, 100vw" reveal="scale-down" revealDelay={200} />
+		<OptimizedImage src={media.home.gallery[2]} alt="An outdoor dining terrace overlooking the coast." class="cover-image" sizes="(min-width: 1200px) 31vw, 100vw" reveal="scale-down" revealDelay={400} />
+	</div>
+</section>

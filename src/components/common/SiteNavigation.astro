@@ -1,0 +1,24 @@
+---
+interface NavItem {
+	label: string;
+	href: string;
+}
+
+interface Props {
+	items: readonly NavItem[];
+	label: string;
+	class: string;
+	linkClass: string;
+}
+
+const { items, label, class: className, linkClass } = Astro.props;
+const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+
+<nav class={className} aria-label={label}>
+	{items.map(({ label: itemLabel, href }) => (
+		<a href={href} class={linkClass} aria-current={href === currentPath ? 'page' : undefined}>
+			{itemLabel}
+		</a>
+	))}
+</nav>

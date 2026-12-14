@@ -1,0 +1,16 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="services-intro section-pad" aria-labelledby="services-intro-title">
+	<div class="site-container services-intro__grid">
+		<div class="services-intro__copy" data-reveal="slide-left-small">
+			<SectionHeading><span id="services-intro-title">Considered Care<br />Exceptional Attention</span></SectionHeading>
+			<p>No two residences are alike. Each deserves an approach that reflects its individual character, the expectations of its owners and the standard of care it requires. Our team takes a personal interest in every property, providing attentive oversight and ongoing care with discretion at every stage.</p>
+			<p>From regular property inspections and monitoring to coordinating trusted local providers and ensuring your residence is ready for your return, every responsibility is handled with precision and care. Whether occupied or unoccupied, your home remains under the attentive supervision of a dedicated local team who understand its needs and take pride in preserving its condition and presentation.</p>
+		</div>
+		<div class="services-intro__photo"><OptimizedImage src={media.services.consideredCare} alt="A considered, light-filled interior at a coastal home." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-right-small" revealDelay={200} /></div>
+	</div>
+</section>

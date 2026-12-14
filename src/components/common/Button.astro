@@ -1,0 +1,15 @@
+---
+interface Props {
+	href: string;
+	variant?: 'primary' | 'outline' | 'phone';
+	large?: boolean;
+	class?: string;
+}
+
+const { href, variant = 'primary', large = false, class: className = '' } = Astro.props;
+---
+
+<a class:list={['button', `button--${variant}`, { 'button--large': large }, className]} href={href}>
+	{variant === 'phone' && <img src="/icons/phone-call.svg" alt="" aria-hidden="true" />}
+	<span><slot /></span>
+</a>

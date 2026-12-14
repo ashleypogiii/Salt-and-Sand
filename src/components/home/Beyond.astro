@@ -1,0 +1,19 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-text-image home-text-image--beyond section-pad" aria-labelledby="beyond-title">
+	<div class="site-container home-text-image__inner">
+		<div class="home-text-image__photo"><OptimizedImage src={media.home.propertyManagement} alt="A relaxed outdoor terrace at a Noosa home." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="home-text-image__copy" data-reveal="slide-right-small" data-reveal-delay="200">
+			<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+			<div>
+				<SectionHeading><span id="beyond-title">Go Beyond<br class="home-text-image__desktop-break" /> Property Management.</span></SectionHeading>
+				<p>We believe exceptional property care begins with understanding the individual needs of every owner and residence. Our approach is personal, proactive and centred on maintaining the highest standards.</p>
+				<p>From ongoing management to the finer details of presentation, our dedicated team ensures your property receives consistent attention, professional oversight and the discretion you expect.</p>
+			</div>
+		</div>
+	</div>
+</section>

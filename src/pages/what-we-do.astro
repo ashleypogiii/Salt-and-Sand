@@ -1,0 +1,13 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import ServiceList from '../components/services/ServiceList.astro';
+import ServicesIntro from '../components/services/ServicesIntro.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="What We Do | Salt & Sand" description="Salt & Sand provides discreet property care and attentive oversight for discerning homeowners who value privacy and meticulous standards.">
+	<PageBanner title="What We Do" subtitle="Salt &amp; Sand provides discreet property care and attentive oversight for discerning homeowners who value privacy and meticulous standards." image={media.services.hero} imageAlt="A coastal home with a covered outdoor living area." />
+	<ServicesIntro />
+	<ServiceList />
+</Layout>

@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import ContactSection from '../components/contact/ContactSection.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="Contact Us | Salt & Sand" description="Start a conversation with Salt & Sand about your Noosa residence and how our local team can support your time in Noosa.">
+	<PageBanner title="Contact Us" subtitle="We welcome an open conversation about your residence and how we can support your time in Noosa." image={media.about.propertyView} imageAlt="A private coastal balcony overlooking the sea." />
+	<ContactSection />
+</Layout>

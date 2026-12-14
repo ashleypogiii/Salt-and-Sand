@@ -1,11 +1,21 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Beyond from '../components/home/Beyond.astro';
+import Gallery from '../components/home/Gallery.astro';
+import Hero from '../components/home/Hero.astro';
+import Intro from '../components/home/Intro.astro';
+import PremiumCare from '../components/home/PremiumCare.astro';
+import Values from '../components/home/Values.astro';
+import TestimonialFeature from '../components/common/TestimonialFeature.astro';
+import { media } from '../data/site';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Salt & Sand | Property Care & Management" description="Discreet, personalised property care for discerning owners in Noosa, with exceptional standards, meticulous attention to detail and complete peace of mind.">
+	<Hero />
+	<Intro />
+	<Values />
+	<PremiumCare />
+	<Beyond />
+	<TestimonialFeature image={media.home.propertyCare} imageAlt="A private pool and landscaped garden at a coastal residence." />
+	<Gallery />
 </Layout>

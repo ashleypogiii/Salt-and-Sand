@@ -1,0 +1,15 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import History from '../components/about/History.astro';
+import PersonalApproach from '../components/about/PersonalApproach.astro';
+import WhyChooseUs from '../components/about/WhyChooseUs.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="Who We Are | Salt & Sand" description="Meet Salt & Sand, a local Noosa team providing discreet property care, regular oversight and personalised service for premium coastal homes.">
+	<PageBanner title="Who We Are" subtitle="Salt &amp; Sand provides discreet property caretaking and regular oversight across Noosa, ensuring every detail of your home is carefully attended to while you are away." image={media.about.hero} imageAlt="A Noosa coastline viewed from above the shoreline." />
+	<History />
+	<WhyChooseUs />
+	<PersonalApproach />
+</Layout>

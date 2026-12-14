@@ -1,0 +1,27 @@
+---
+import { services } from '../../data/site';
+---
+
+<section class="service-list section-pad" aria-label="Property care services">
+	<div class="site-container service-list__grid">
+		{services.map((service, index) => (
+			<article class="service-card" data-reveal="scale-down" data-reveal-delay={index * 200}>
+				<div class:list={['service-card__icon', { 'service-card__icon--housekeeping': service.icon === 'housekeeping' }]} aria-hidden={service.icon === 'housekeeping' ? 'true' : undefined}>
+					{service.icon === 'housekeeping' ? (
+						<>
+							<img class="housekeeping-main housekeeping-main--desktop" src="/icons/services/housekeeping.svg" alt="" />
+							<img class="housekeeping-main housekeeping-main--mobile" src="/icons/services/housekeeping-mobile.svg" alt="" />
+							<img class="housekeeping-detail housekeeping-detail--one" src="/icons/services/housekeeping-detail-1.svg" alt="" />
+							<img class="housekeeping-detail housekeeping-detail--two" src="/icons/services/housekeeping-detail-2.svg" alt="" />
+							<img class="housekeeping-detail housekeeping-detail--three" src="/icons/services/housekeeping-detail-3.svg" alt="" />
+						</>
+					) : (
+						<img src={service.icon} alt="" aria-hidden="true" />
+					)}
+				</div>
+				<h2>{service.title}</h2>
+				<p>{service.description}</p>
+			</article>
+		))}
+	</div>
+</section>

@@ -1,0 +1,23 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-why section-pad" aria-labelledby="about-why-title">
+	<div class="site-container about-why__grid">
+		<div class="about-why__photo"><OptimizedImage src={media.about.beachTerrace} alt="A quiet terrace with soft furnishings overlooking the ocean." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-right-small" /></div>
+		<div class="about-why__copy" data-reveal="slide-left-small" data-reveal-delay="200">
+			<SectionHeading><span id="about-why-title">Why Choose Us</span></SectionHeading>
+			<p class="about-why__desktop-copy">Managing a residence from a distance calls for confidence in the people entrusted with its care. Salt &amp; Sand provides a dedicated, local team with a personal understanding of each property, ensuring consistent attention, considered maintenance and the highest standards of presentation.</p>
+			<p class="about-why__desktop-copy">With over 14 years of experience in Noosa, our in-house team brings discretion, meticulous attention to detail and an established understanding of the coastal environment. Every property receives personalised care and professional oversight, whether owners are in residence or away.</p>
+			<p class="about-why__mobile-copy">Managing a luxury property remotely often means dealing with fragmented services, inconsistent standards, and the constant stress of checking in on work yourself. Salt &amp; Sand removes that burden entirely by acting as your dedicated local counterpart, protecting both your time and your investment.</p>
+			<p class="about-why__mobile-copy">We combine fourteen years of coastal experience with absolute discretion. By keeping our client list tight, we give every property the hands-on oversight and meticulous care required to handle Noosa’s unique environment.</p>
+			<ul class="about-features">
+				<li><span class="about-features__icon"><img src="/icons/single-point-of-contact.svg" alt="" aria-hidden="true" /></span><span><strong>Single point of contact</strong><span>You deal directly with Marion and Craig, ensuring total clarity and direct accountability every step of the way.</span></span></li>
+				<li><span class="about-features__icon"><img src="/icons/in-house-team.svg" alt="" aria-hidden="true" /></span><span><strong>Expert, In-House Team</strong><span>Every person on your property is personally trained and vetted by us to protect your security and privacy.</span></span></li>
+				<li><span class="about-features__icon"><img src="/icons/coastal-oversight.svg" alt="" aria-hidden="true" /></span><span><strong>Experience in Coastal Conditions</strong><span>We catch micro-issues early before salt, humidity, and weather turn small oversights into major repairs.</span></span></li>
+			</ul>
+		</div>
+	</div>
+</section>

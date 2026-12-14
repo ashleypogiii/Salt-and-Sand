@@ -1,0 +1,11 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PageBanner from '../components/common/PageBanner.astro';
+import TestimonialFeature from '../components/common/TestimonialFeature.astro';
+import { media } from '../data/site';
+---
+
+<Layout title="What They Say | Salt & Sand" description="Read about the experience of a homeowner who entrusted Salt & Sand with the care of their Noosa residence.">
+	<PageBanner title="What They Say" subtitle="The experiences of homeowners who entrust us with the care of their residences." image={media.testimonials.hero} imageAlt="The ocean along the Noosa shoreline." />
+	<TestimonialFeature image={media.home.gallery[1]} mobileImage={media.testimonials.oliviaReviewMobile} imageAlt="Outdoor dining on a coastal terrace beside the ocean." page />
+</Layout>

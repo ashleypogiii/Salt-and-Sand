@@ -1,0 +1,21 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-values" aria-labelledby="home-values-title">
+	<div class="site-container home-values__inner">
+		<div class="home-values__photo"><OptimizedImage src={media.home.propertyCare} alt="A private pool and landscaped garden at a coastal residence." class="cover-image" sizes="(min-width: 1200px) 36vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="home-values__panel" data-reveal="slide-right-small" data-reveal-delay="200">
+			<div class="home-values__card">
+				<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+				<SectionHeading class="home-values__title"><span id="home-values-title">A More Considered Approach To Property Management.</span></SectionHeading>
+				<div class="home-values__copy">
+					<p>To be Noosa’s trusted name in exceptional residential property care, recognised for our integrity, discretion and uncompromising standards.</p>
+					<p>To provide personalised property management through experienced people, thoughtful service and meticulous attention to every detail.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

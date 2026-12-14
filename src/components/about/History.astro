@@ -1,0 +1,25 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-history section-pad" aria-labelledby="about-history-title">
+	<div class="site-container about-history__grid">
+		<div class="about-history__visual" data-reveal="slide-left-small">
+			<SectionHeading><span id="about-history-title">From The Ground Up</span></SectionHeading>
+			<div class="about-history__photo about-history__photo--first"><OptimizedImage src={media.about.noosaResidences} alt="Noosa residences set above a coastal garden." class="cover-image" sizes="(min-width: 1200px) 42vw, 100vw" /></div>
+						<div class="about-history__prose">
+				<p>We keep our portfolio intentionally small, handing you one contact, one clear line of communication, and absolute freedom to simply arrive and enjoy.</p>
+				
+			</div>
+		</div>
+		<div class="about-history__story" data-reveal="slide-right-small" data-reveal-delay="200">
+			<div class="about-history__prose">
+				<p>Fourteen years ago in Noosa, we recognised how easily premium coastal homes could fall into neglect when overseen from a distance or passed between unfamiliar faces. Salt &amp; Sand was established to offer a more personal approach to property care, built around discretion, trust and a single point of accountability for homeowners who value their privacy and their property.</p>
+				<p>Based across Little Cove, Sunshine Beach and Noosa Sound, we understand how salt air, humidity and coastal weather affect a home over time. We provide regular property oversight and meticulous care, keeping a close eye on every detail to preserve your home’s condition and presentation, whether you are in residence or away.</p>
+			</div>
+			<div class="about-history__photo about-history__photo--second"><OptimizedImage src={media.about.coastalHome} alt="A quiet coastal home with an ocean outlook." class="cover-image" sizes="(min-width: 1200px) 42vw, 100vw" /></div>
+		</div>
+	</div>
+</section>

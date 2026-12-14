@@ -1,0 +1,46 @@
+---
+import type { ImageMetadata } from 'astro';
+import { media, testimonials } from '../../data/site';
+import OptimizedImage from './OptimizedImage.astro';
+import SectionHeading from './SectionHeading.astro';
+
+interface Props {
+	image: ImageMetadata;
+	imageAlt: string;
+	mobileImage?: ImageMetadata;
+	page?: boolean;
+}
+
+const { image, imageAlt, mobileImage, page = false } = Astro.props;
+---
+
+<section class:list={['testimonial-feature', { 'testimonial-feature--page': page, 'testimonial-feature--has-mobile': Boolean(mobileImage) }]} aria-labelledby="testimonial-heading">
+	<div class="testimonial-feature__inner">
+		<div class="testimonial-feature__photo">
+			<OptimizedImage src={image} alt={imageAlt} class="testimonial-feature__image testimonial-feature__image--desktop" sizes="(min-width: 1200px) 35vw, 100vw" reveal="slide-left-small" />
+			{mobileImage && <OptimizedImage src={mobileImage} alt={imageAlt} class="testimonial-feature__image testimonial-feature__image--mobile" sizes="100vw" reveal="slide-left-small" />}
+		</div>
+		<div class="testimonial-feature__copy" data-reveal="slide-top-medium" data-reveal-delay="200">
+			<SectionHeading class="testimonial-feature__heading"><span id="testimonial-heading">{testimonials[0].heading[0]}<br />{testimonials[0].heading[1]}</span></SectionHeading>
+			<div class="testimonial-slider" data-testimonial-slider data-testimonials={JSON.stringify(testimonials)} tabindex="0" aria-label="Customer testimonial">
+				<div class="testimonial-slider__content" data-testimonial-content>
+					<blockquote aria-live="polite">{testimonials[0].quote}</blockquote>
+					<p class="testimonial-slider__author">{testimonials[0].author}</p>
+				</div>
+				<div class="testimonial-slider__controls">
+					<div class="testimonial-slider__dots" aria-label={`${testimonials.length} testimonials`}>
+						{testimonials.map((_, index) => <button type="button" class:list={['testimonial-slider__dot', { 'is-current': index === 0 }]} aria-label={`Show testimonial ${index + 1}`} aria-current={index === 0 ? 'true' : undefined} data-testimonial-dot></button>)}
+					</div>
+					<div class="testimonial-slider__arrows">
+						<button type="button" aria-label="Previous testimonial" data-testimonial-prev>
+							<img src="/icons/chevron-left.svg" alt="" aria-hidden="true" />
+						</button>
+						<button type="button" aria-label="Next testimonial" data-testimonial-next>
+							<img src="/icons/chevron-right.svg" alt="" aria-hidden="true" />
+						</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

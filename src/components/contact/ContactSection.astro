@@ -1,0 +1,26 @@
+---
+import ContactForm from '../common/ContactForm.astro';
+import { contactInfo } from '../../data/site';
+---
+
+<section class="contact-section section-pad" aria-labelledby="contact-section-title">
+	<div class="site-container contact-section__grid">
+		<div class="contact-section__details" data-reveal="slide-left-small">
+			<div class="contact-section__intro">
+				<h2 id="contact-section-title">Get In Touch With Us</h2>
+				<p>Every property relationship starts with a simple conversation. Fill out the form below or reach out to Marion and Craig directly to discuss how we can support your home. We read every message personally and will respond to you within twenty-four hours.</p>
+			</div>
+			<div class="contact-section__methods">
+				<div class="contact-method">
+					<p class="contact-method__label">Email</p>
+					<div class="contact-method__value"><img src="/icons/email.svg" alt="" aria-hidden="true" /><a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a></div>
+				</div>
+				<div class="contact-method">
+					<p class="contact-method__label">Phone</p>
+					<div class="contact-method__value"><img src="/icons/contact-phone.svg" alt="" aria-hidden="true" /><a href={`tel:${contactInfo.phoneHref}`}>{contactInfo.phone}</a></div>
+				</div>
+			</div>
+		</div>
+		<ContactForm />
+	</div>
+</section>

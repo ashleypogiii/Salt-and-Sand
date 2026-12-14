@@ -1,0 +1,18 @@
+---
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="about-personal section-pad" aria-labelledby="about-personal-title">
+	<div class="site-container about-personal__grid">
+		<div class="about-personal__photo"><OptimizedImage src={media.about.propertyView} alt="A private balcony with a view toward the Noosa coastline." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-left-small" /></div>
+		<div class="about-personal__copy" data-reveal="slide-right-small" data-reveal-delay="200">
+			<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+			<SectionHeading><span id="about-personal-title">A More Personal Approach To Property Care</span></SectionHeading>
+			<p>Entrusting your residence to someone else requires confidence in their discretion, judgement and attention to detail. At Salt &amp; Sand, we take a personal approach to property care, building lasting relationships through trust, privacy and clear accountability.</p>
+			<p>With over 14 years of experience in Noosa, our in-house team provides regular property inspections, meticulous oversight and personalised care. We understand the standards expected of premium coastal homes and take responsibility for preserving their condition and presentation throughout the year.</p>
+			<p>Whether preparing your residence for your arrival or overseeing its care while you are away, we provide a consistent local presence and the reassurance that every detail is being attended to.</p>
+		</div>
+	</div>
+</section>

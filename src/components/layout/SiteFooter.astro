@@ -1,0 +1,42 @@
+---
+import { contactInfo, media, sitePages } from '../../data/site';
+import OptimizedImage from '../common/OptimizedImage.astro';
+import Button from '../common/Button.astro';
+import SiteNavigation from '../common/SiteNavigation.astro';
+---
+
+<footer class="site-footer">
+	<div class="site-footer__panel">
+		<div class="site-footer__watermark" aria-hidden="true">
+			<OptimizedImage src={media.footerWatermark} alt="" class="footer-watermark" sizes="(max-width: 767px) 1158px, 1158px" fit="contain" quality={90} />
+		</div>
+		<section class="footer-cta" aria-labelledby="footer-cta-title" data-reveal="slide-top-medium">
+			<h2 id="footer-cta-title">Your Property Deserves Exceptional Care</h2>
+			<Button href="/contact-us" large>Contact Us</Button>
+		</section>
+		<div class="footer-main">
+			<div class="footer-brand">
+				<a class="footer-brand__logo" href="/" aria-label="Salt & Sand home">
+					<OptimizedImage src={media.logo} alt="Salt & Sand" class="footer-logo" sizes="(max-width: 767px) 348px, 444px" fit="contain" quality={90} />
+				</a>
+				<div class="footer-brand__copy">
+					<p class="footer-brand__tagline">Exceptional Property Care. Thoughtful Management.</p>
+					<p>Providing personalised residential property management, and care throughout Noosa.</p>
+				</div>
+			</div>
+			<div class="footer-links">
+				<h2>Quick Links</h2>
+				<SiteNavigation items={sitePages} class="footer-links__nav" linkClass="footer-links__link" label="Footer navigation" />
+			</div>
+			<div class="footer-contact">
+				<h2>Contact Info</h2>
+				<p>{contactInfo.hours}</p>
+				<a href={`mailto:${contactInfo.email}`}>{contactInfo.email}</a>
+				<a href={`tel:${contactInfo.phoneHref}`}>{contactInfo.phone}</a>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>Copyright © 2026 Salt &amp; Sand. All rights reserved.</p>
+		</div>
+	</div>
+</footer>

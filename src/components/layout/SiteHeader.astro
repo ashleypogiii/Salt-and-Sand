@@ -1,0 +1,32 @@
+---
+import { media, sitePages, contactInfo } from '../../data/site';
+import OptimizedImage from '../common/OptimizedImage.astro';
+import Button from '../common/Button.astro';
+import SiteNavigation from '../common/SiteNavigation.astro';
+---
+
+<header class="site-header" data-site-header>
+	<div class="site-header__inner">
+		<a class="site-header__brand" href="/" aria-label="Salt & Sand home">
+			<OptimizedImage src={media.logo} alt="Salt & Sand" class="site-header__logo" sizes="(max-width: 1119px) 131px, 297px" fit="contain" quality={90} />
+		</a>
+		<SiteNavigation items={sitePages} class="desktop-nav" linkClass="desktop-nav__link" label="Primary navigation" />
+		<div class="site-header__actions">
+			<Button href={`tel:${contactInfo.phoneHref}`} variant="phone">{contactInfo.phone}</Button>
+			<button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+				<span class="menu-toggle__icon" aria-hidden="true">
+					<span></span>
+					<span></span>
+					<span></span>
+				</span>
+			</button>
+		</div>
+	</div>
+	<div id="mobile-menu" class="mobile-menu" hidden>
+		<SiteNavigation items={sitePages} class="mobile-menu__nav" linkClass="mobile-menu__link" label="Mobile navigation" />
+		<a class="mobile-menu__phone" href={`tel:${contactInfo.phoneHref}`}>
+			<img src="/icons/phone-call.svg" alt="" aria-hidden="true" />
+			<span>{contactInfo.phone}</span>
+		</a>
+	</div>
+</header>

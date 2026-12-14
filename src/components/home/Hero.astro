@@ -1,0 +1,25 @@
+---
+import Button from '../common/Button.astro';
+import OptimizedImage from '../common/OptimizedImage.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-hero" aria-labelledby="home-title">
+	<div class="home-hero__background" aria-hidden="true"><OptimizedImage src={media.home.hero} alt="" class="cover-image" sizes="100vw" priority position="center" /></div>
+	<div class="home-hero__shade" aria-hidden="true"></div>
+	<div class="home-hero__content" data-reveal="scale-down">
+		<div class="home-hero__brand" aria-label="Salt & Sand">
+			<OptimizedImage src={media.brandMark} alt="" class="home-hero__mark" sizes="100px" fit="contain" quality={90} />
+			<OptimizedImage src={media.home.wordmarkDesktop} alt="Salt & Sand" class="home-hero__wordmark home-hero__wordmark--desktop" sizes="(min-width: 1000px) 945px, 90vw" fit="contain" quality={92} />
+			<OptimizedImage src={media.home.wordmarkMobile} alt="Salt & Sand" class="home-hero__wordmark home-hero__wordmark--mobile" sizes="(max-width: 412px) 348px, 85vw" fit="contain" quality={92} />
+		</div>
+		<div class="home-hero__message">
+			<h1 id="home-title">First Class Property Care <span>&amp; Management</span></h1>
+			<p>Discreet, personalised property care for discerning owners. Delivering exceptional standards, meticulous attention to detail and complete peace of mind.</p>
+			<div class="home-hero__actions">
+				<Button href="/contact-us" large>Contact Us</Button>
+				<Button href="/who-we-are" variant="outline" large>Learn More</Button>
+			</div>
+		</div>
+	</div>
+</section>

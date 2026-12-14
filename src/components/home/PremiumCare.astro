@@ -1,0 +1,21 @@
+---
+import Button from '../common/Button.astro';
+import OptimizedImage from '../common/OptimizedImage.astro';
+import SectionHeading from '../common/SectionHeading.astro';
+import { media } from '../../data/site';
+---
+
+<section class="home-text-image home-text-image--premium section-pad" aria-labelledby="premium-care-title">
+	<div class="site-container home-text-image__inner">
+		<div class="home-text-image__photo"><OptimizedImage src={media.home.premiumCare} alt="A light-filled interior at a coastal residence." class="cover-image" sizes="(min-width: 1200px) 47vw, 100vw" reveal="slide-right-small" revealDelay={200} /></div>
+		<div class="home-text-image__copy" data-reveal="slide-left-small">
+			<span class="brand-mark brand-mark--small brand-mark--accent" aria-hidden="true"></span>
+			<div>
+				<SectionHeading><span id="premium-care-title">Premium Care.<br class="home-text-image__desktop-break" /> Every Detail Considered.</span></SectionHeading>
+				<p>We provide a comprehensive approach to residential property care, bringing together property management, professional cleaning, and regular property oversight.</p>
+				<p>Our experienced in-house team takes pride in maintaining the presentation, condition and value of every property, delivering a seamless and personalised experience.</p>
+			</div>
+			<Button href="/what-we-do" variant="outline">Learn More</Button>
+		</div>
+	</div>
+</section>
