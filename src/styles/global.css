@@ -1513,8 +1513,17 @@ section.home-text-image.home-text-image--beyond {
 	justify-content: initial;
 	gap: 32px;
 	margin-inline: auto;
-	border-top: 1px solid #ffffff4d;
 	padding: 56px 0 40px;
+}
+
+.footer-main::before {
+	position: absolute;
+	top: 0;
+	left: 50%;
+	width: 100vw;
+	border-top: 1px solid #ffffff4d;
+	content: "";
+	transform: translateX(-50%);
 }
 
 .footer-brand {
