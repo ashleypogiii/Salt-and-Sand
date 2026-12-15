@@ -1627,7 +1627,6 @@ section.home-text-image.home-text-image--beyond {
 .footer-contact {
 	grid-area: contact;
 	align-self: start;
-	margin-right: -48px;
 	gap: 16px;
 	color: #ffffffb3;
 }
